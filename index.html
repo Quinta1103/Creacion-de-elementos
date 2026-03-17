@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Jugadores del Madrid</h1>
+    <ol id="lista-jugadores">
+        
+
+    </ol>
+    <script>
+        let jugadores = ["Olise","Vinicius","Pitarch","Anccelotti","Camapinga","La Churre"]
+        let nuevoJugador = prompt("Nombre del Fichaje")
+        jugadores.push(nuevoJugador)
+        for ( let i = 0; i< jugadores.length;i=i+1){
+            mili = document.createElement("li");
+            if (jugadores[i]==Raúl){
+                mili.setAttribute("style","color:red")
+            }
+            mili.innerHTML = jugadores[i];
+            document.getElementById("lista-jugadores").appendChild(mili);
+        }
+    </script>
+</body>
+</html>
