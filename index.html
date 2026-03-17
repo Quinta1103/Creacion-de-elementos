@@ -12,12 +12,12 @@
 
     </ol>
     <script>
-        let jugadores = ["Olise","Vinicius","Pitarch","Anccelotti","Camapinga","La Churre"]
+        let jugadores = ["Olise","Vinicius","Pitarch","Ancelotti","Camapinga","La Churre"]
         let nuevoJugador = prompt("Nombre del Fichaje")
         jugadores.push(nuevoJugador)
         for ( let i = 0; i< jugadores.length;i=i+1){
-            mili = document.createElement("li");
-            if (jugadores[i]==Anccelotti){
+            let mili = document.createElement("li");
+            if (jugadores[i]=="Ancelotti"){
                 mili.setAttribute("style","color:red")
             }
             mili.innerHTML = jugadores[i];
